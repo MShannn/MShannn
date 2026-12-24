@@ -8,6 +8,7 @@ I build Android and Flutter apps used by the public, governments and businesses:
 > 🔐 **Code available on request.** Source is private under employer and client NDAs. I'm happy to walk through it in an interview or give temporary read-only access to a specific repo.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mrshaan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrshaan/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mshanportfolio-000?logo=vercel&logoColor=white)](https://mshanportfolio.vercel.app/)
 
 ---
 
