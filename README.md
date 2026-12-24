@@ -3,14 +3,11 @@
 **Senior Android Developer · Kotlin · Jetpack Compose · Flutter**
 📍 London, UK · Shipping secure, production mobile apps
 
-I build Android and Flutter apps used by the public, governments and businesses: police safety apps, biometric workforce systems (face, fingerprint, NFC) and subscription apps live on Google Play and the App Store. Most of my work is for clients under NDA, so the source is private, but the apps are live. You can try them below.
+I build Android and Flutter apps used by the public, governments and businesses: police safety apps, biometric workforce systems (face, fingerprint, NFC) and subscription apps live on Google Play and the App Store. Most of my work was built for employers and clients under NDA, so the source is private, but the apps are live. You can try them below.
 
-> 🔐 **Code available on request.** Source is private under client NDAs. I'm happy to walk through it in an interview or give temporary read-only access to a specific repo.
+> 🔐 **Code available on request.** Source is private under employer and client NDAs. I'm happy to walk through it in an interview or give temporary read-only access to a specific repo.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mrshaan-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrshaan/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-mshanportfolio-000?logo=vercel&logoColor=white)](https://mshanportfolio.vercel.app/)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f8574f01b67fa2c4)
-[![Fiverr](https://img.shields.io/badge/Fiverr-mr__shan-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/users/mr_shan)
 
 ---
 
@@ -59,12 +56,12 @@ I build Android and Flutter apps used by the public, governments and businesses:
 
 ## 🧩 Other highlights
 - **Biometric kiosks:** tablet attendance apps with face recognition, fingerprint scanners and NFC cards
-- **PhoneLock:** Kotlin Device Owner app that remotely locks financed phones and survives factory reset
+- **PhoneLock (personal project, in development):** Kotlin Device Owner app that remotely locks financed phones and survives factory reset
 - **Computer vision on mobile:** YOLO card detection, TensorFlow face recognition
 
 ---
 
-## 🗂 Project catalog (120+ repos, mostly private for client NDAs)
+## 🗂 Project catalog (120+ repos, mostly private)
 
 <details open>
 <summary><b>🧑‍💼 Biometric attendance & workforce (Surfway, Denmark)</b></summary>
@@ -97,7 +94,7 @@ I build Android and Flutter apps used by the public, governments and businesses:
 <details>
 <summary><b>☁️ SaaS, backend & web</b></summary>
 
-- **PhoneLock:** multi-tenant SaaS for installment phone sales (NestJS + Prisma API, Next.js portal, Kotlin Device Owner app)
+- **PhoneLock (personal project, in development):** multi-tenant SaaS for installment phone sales (NestJS + Prisma API, Next.js portal, Kotlin Device Owner app)
 - **Insider Prizes:** competition platform and mobile app (Next.js, Flutter)
 - **Vigilint Security (SIA):** course and batch booking app
 - **Task management system**, **Facebook leads management** (Graph API)
