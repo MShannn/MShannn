@@ -83,7 +83,6 @@ I build Android and Flutter apps used by the public, governments and businesses:
 <details>
 <summary><b>🧠 AI, ML & computer vision</b></summary>
 
-- **AI betting copilot:** LangGraph agent on Amazon Bedrock taking bets over SMS
 - **Visiting-card detection:** YOLOv8 detect, crop and save
 - **Pet breed detection:** TensorFlow Lite object and breed detection
 - **Face recognition:** TensorFlow and OpenCV apps, plus a Python school-security face-recognition system
